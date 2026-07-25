@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WebRTCP2P/WebRTCP2P.vcxproj" Id="f12c888d-252f-4acf-b2e2-b9e85a129fa9" />
+</Solution>
